@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: #05687e;
+    text-align: center;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+    background-color: rgba(0,0,0,1);
+}
+.head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(to bottom, #012670, rgb(249, 255, 158));
+    background-color: rgba(0,0,0,1);
+    font-size: 80px;
+}
+.game{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+}
+.container{
+    margin-top: 15px;
+    height: 600px;
+    width: 550px;
+    background-color: rgba(0,0,0,0.5);
+    border:  2px solid rgb(134, 134, 134);
+    border-radius: 12px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow:  0 0 30px rgba(0, 0, 0, 0.8);
+}
+.player{
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    width: 100%;
+    text-align: center;
+}
+
+
+.box{
+    height:150px;
+    width:150px;
+    margin: 10px;
+    border-radius: 12px;
+    background-color: rgb(249, 255, 158);
+    box-shadow:  0 0 5px rgb(255, 255, 255);
+    font-size: 100px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    color:black;
+}
+
+
+.reset-btn{
+    margin: 20px;
+    padding: 10px 30px;
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid black;
+    border-radius: 15px;
+    cursor: pointer; 
+    transition: all 0.3s ease;   
+}
+
+.reset-btn:hover{
+    background-color: rgb(0, 29, 108);
+    color: white;
+    border: 2px solid rgb(0, 0, 0);
+    transition: scale(3);
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+    overflow: hidden;
+}
+
+.reset{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    margin-top: 180px;
+}
+
+.winner, .draw{
+    font-size: 50px;
+    position: absolute;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(to bottom, #1135ff, rgb(255, 93, 72));
+}
+.hide{
+     display: none;
+     position: absolute;
+}
+
